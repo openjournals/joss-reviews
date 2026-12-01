@@ -6,7 +6,7 @@
 - Archive the release on Zenodo/figshare/etc and post the DOI here.
 - **Make sure that the title and author list (including ORCIDs) in the archive match those in the JOSS paper**.
 - **Make sure that the license listed for the archive is the same as the software license**.
-- If any reviewers have asked to be credited by name and ORCID, add their details to the `reviewers` section of `paper.md` ([instructions](https://joss.readthedocs.io/en/latest/paper.html#reviewers)).
+- Merge any pull requests from reviewers adding their name and ORCID to the `reviewers` section of `paper.md` ([details](https://joss.readthedocs.io/en/latest/paper.html#reviewers)). Please don't add reviewers' details yourself.
 
 ## Editor Tasks Prior to Acceptance
 - [ ] Double check rendering of paper with ``@editorialbot generate pdf``
