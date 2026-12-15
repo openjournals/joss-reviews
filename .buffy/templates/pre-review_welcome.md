@@ -12,4 +12,4 @@ For example, to regenerate the paper pdf after making changes in the paper's md 
 @{{bot_name}} generate pdf
 ```
 
-Please remember that conversational use of AI between reviewers, authors, and editors is not permitted, except for translation support
+Please remember that conversational use of AI between reviewers, authors, and editors is not permitted, except for translation support.
